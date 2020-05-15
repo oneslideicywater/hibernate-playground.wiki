@@ -21,14 +21,19 @@ public static class Person {
 	private Long id;
 
 	@OneToMany(cascade = CascadeType.ALL, orphanRemoval = true)
-	private List<Phone> phones = new ArrayList<>();  // 1.
+	private List<Phone> phones = new ArrayList<>();  // <1>
 }
 
 @Entity(name = "Phone")
 public static class Phone {
         //无关属性省略
+        @ManyToOne
+	private Person person; // <2>
 }
 ----
-
-1. 这里Person属性中包含Phone集合，所以这里算一个方向。Phone中如果包含Person属性，也是一个方向。如果只有一个方向，是单向的。
+<1> 这里Person属性中包含Phone集合，所以这里算一个方向。
+<2> Phone中如果包含Person属性，也是一个方向。如果只有一个方向，是单向的。
 如果有两个，就是双向的。
+
+
+
