@@ -1,0 +1,4 @@
+https://stackoverflow.com/questions/32453989/what-is-the-solution-for-the-n1-issue-in-jpa-and-hibernate[What is the solution for the N+1 issue in JPA and Hibernate?]
+
+一个查询查询到N个记录，然后使用N个记录因为要找关联数据又产生了N个SQL语句。
+
