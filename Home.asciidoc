@@ -1,1 +1,9 @@
-Hibernate使用的注意事项
+persistent unit:  可以简单的理解为一个数据源和其相关ORM配置。
+
+persistent context
+
+== 配置方式
+
+可以通过注解和xml映射文件的方式配置hibernate ORM行为。
+
+
