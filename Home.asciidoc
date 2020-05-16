@@ -10,3 +10,14 @@ Both the ``org.hibernate.Session`` API and ``javax.persistence.EntityManager`` A
 可以通过注解和xml映射文件的方式配置hibernate ORM行为。
 
 
+== dirty checking
+
+Hibernate会把改变的对象进行flush.如何检测对象改变呢？ JVM里的对象和数据库对应的数据不一致。一种是找到全部对象对应的行，然后和内存中的对象做对比。这种做法很低效，因为很多对象状态是没有改变的。
+
+后面引入了字节码优化（bytecode enhancement）,可以在对象上添加脏数据检查（dirty-checking）字段。这样只需要查看对象的脏检字段就可以了。
+
+=== 
+
+
+
+
