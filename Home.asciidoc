@@ -1,6 +1,9 @@
 persistent unit:  可以简单的理解为一个数据源和其相关ORM配置。
 
-persistent context
+persistent context： 就是一直使用的EntityManager,用这个类可以开启事务，CURD. 笼统的说就是处理持久化数据的上下文。
+
+[NOTE]
+Both the ``org.hibernate.Session`` API and ``javax.persistence.EntityManager`` API represent a context for dealing with persistent data. This concept is called a *persistence context*. Persistent data has a state in relation to both a persistence context and the underlying database.
 
 == 配置方式
 
